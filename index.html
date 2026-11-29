@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LyftAds | Meta Ads & Google Ads Agency for Growing Businesses</title>
+<meta name="description" content="LyftAds helps small and medium businesses grow digitally with Meta Ads and Google Ads. Get more qualified leads and sales at a lower cost. Book a free ad account audit.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F7FB;--ink:#0D1B3E;--blue:#2B55FF;--sun:#FFCB3D;--mist:#E3E8F5;--mute:#55618A;--white:#fff;
+--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;max-width:18ch}
+p{max-width:62ch}
+header{position:sticky;top:0;z-index:5;background:rgba(246,247,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--mist)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--display);font-weight:800;font-size:24px;text-decoration:none;letter-spacing:-.03em}
+.logo b{color:var(--blue)}
+.links{display:flex;gap:28px;align-items:center;font-weight:500;font-size:15px}
+.links a{text-decoration:none}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:var(--white);padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:0;font:600 16px var(--body);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:var(--ink);transform:translateY(-2px)}
+.btn.sm{padding:10px 20px;font-size:15px}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--white)}
+/* hero */
+.hero{padding:72px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+h1{font-size:clamp(42px,7vw,84px);font-weight:800}
+h1 u{text-decoration:none;background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%)}
+.hero p.lead{font-size:20px;margin:26px 0 32px;color:var(--mute)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.steps{display:flex;align-items:flex-end;gap:10px;height:340px}
+.steps div{flex:1;border-radius:14px 14px 0 0;background:var(--mist);position:relative;transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.steps div:nth-child(1){height:22%}.steps div:nth-child(2){height:36%;animation-delay:.1s}
+.steps div:nth-child(3){height:52%;animation-delay:.2s;background:#C5D0F5}
+.steps div:nth-child(4){height:72%;animation-delay:.3s;background:#8CA2FA}
+.steps div:nth-child(5){height:100%;animation-delay:.4s;background:var(--blue)}
+.steps span{position:absolute;top:10px;left:0;right:0;text-align:center;font:700 13px var(--display);color:var(--ink)}
+.steps div:nth-child(5) span{color:var(--white)}
+@keyframes rise{from{transform:scaleY(0)}}
+.proof{border-top:1px solid var(--mist);background:var(--white)}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;padding-top:20px;padding-bottom:20px;font-weight:500;color:var(--mute);font-size:15px}
+/* sections */
+section{padding:96px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:48px}
+.head p{color:var(--mute)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--white);border-radius:22px;padding:32px;border:1px solid var(--mist)}
+.card h3{font-size:25px;font-weight:700;margin-bottom:10px}
+.card p{color:var(--mute);font-size:16px}
+.card ul{margin:16px 0 0;padding-left:18px;font-size:15px}
+.card li{margin-bottom:4px}
+.card.big{background:var(--ink);color:var(--white);grid-row:span 1}
+.card.big p,.card.big li{color:#C7D0EE}
+.dark{background:var(--ink);color:var(--white)}
+.dark .head p{color:#B8C3E8}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.flow div{padding:0 28px 0 0;border-top:3px solid var(--blue);padding-top:24px;counter-increment:s}
+.flow div::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--ink);font:800 16px var(--display);margin-bottom:16px}
+.flow h3{font-size:22px;margin-bottom:8px}
+.flow p{color:#B8C3E8;font-size:15.5px}
+.who{display:flex;flex-wrap:wrap;gap:12px}
+.who span{background:var(--white);border:1px solid var(--mist);padding:12px 22px;border-radius:999px;font-weight:600}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.promise h3{font-size:22px;margin-bottom:8px}
+.promise p{color:var(--mute);font-size:16px}
+details{border-bottom:1px solid var(--mist);padding:22px 0}
+summary{font:700 20px var(--display);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:26px;color:var(--blue);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--mute)}
+.faq{max-width:780px}
+/* contact */
+.contact{background:var(--blue);color:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact p{color:#DCE4FF}
+form{background:var(--white);color:var(--ink);border-radius:24px;padding:32px;display:grid;gap:16px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:400 16px var(--body);padding:13px 14px;border:1.5px solid var(--mist);border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{padding:36px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){
+.hero-grid,.head,.contact-grid{grid-template-columns:1fr}
+.svc,.promise{grid-template-columns:1fr}
+.flow{grid-template-columns:1fr 1fr;row-gap:36px}
+.steps{height:220px}
+.links a:not(.btn){display:none}
+section{padding:72px 0}
+}
+@media(max-width:520px){.flow,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.float{position:fixed;right:20px;bottom:20px;z-index:6;box-shadow:0 8px 24px rgba(13,27,62,.25)}
+.direct{margin-top:28px;display:grid;gap:6px;font-weight:600}
+.direct a{color:var(--white)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Lyft<b>Ads</b></a>
+<div class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="btn sm" href="#contact">Get a quote</a></div>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
+<h1>Paid ads that bring in <u>customers</u>, not just clicks.</h1>
+<p class="lead">LyftAds helps small and medium businesses grow digitally with Meta Ads and Google Ads. We cut wasted spend, tighten your tracking, and scale what works.</p>
+<div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn alt" href="#services">See what we do</a></div>
+</div>
+<div class="steps" aria-hidden="true"><div><span>Week 1</span></div><div><span>Wk 3</span></div><div><span>Wk 6</span></div><div><span>Wk 10</span></div><div><span>Wk 14</span></div></div>
+</div>
+</div>
+<div class="proof"><div class="wrap"><span>Meta Ads</span><span>Google Search</span><span>Performance Max</span><span>YouTube Ads</span><span>Retargeting</span><span>Conversion tracking</span></div></div>
+</div>
+
+<section id="services"><div class="wrap">
+<div class="head"><h2>Two platforms. One job: profitable growth.</h2><p>We focus on the ad channels where growing businesses get the most return, and we run them together so your budget goes where it performs best.</p></div>
+<div class="svc">
+<div class="card big"><h3>Meta Ads</h3><p>Facebook and Instagram campaigns built to generate leads and sales, with creative testing built in.</p><ul><li>Lead gen and sales campaigns</li><li>Ad creative and copy testing</li><li>Retargeting and lookalike audiences</li><li>Conversions API setup</li></ul></div>
+<div class="card"><h3>Google Ads</h3><p>Reach people already searching for what you sell, and pay only for traffic that fits.</p><ul><li>Search and Performance Max</li><li>Keyword and negative keyword control</li><li>Local and Shopping campaigns</li><li>Call and form tracking</li></ul></div>
+<div class="card"><h3>Tracking and landing pages</h3><p>Ads only work when you can see which ones make money. We fix the measurement behind them.</p><ul><li>GA4 and pixel setup</li><li>Conversion landing pages</li><li>Monthly reporting in plain English</li><li>Lead and sales attribution</li></ul></div>
+</div></div></section>
+
+<section id="process" class="dark"><div class="wrap">
+<div class="head"><h2>How we get you from audit to scale</h2><p>A clear four-step process, so you always know what we’re doing and why.</p></div>
+<div class="flow">
+<div><h3>Audit</h3><p>We review your ad accounts, tracking, and offers to find where money is leaking.</p></div>
+<div><h3>Build</h3><p>We set up campaigns, creative, and tracking around your goals and your cost per lead target.</p></div>
+<div><h3>Test</h3><p>We run structured tests on audiences, ads, and landing pages, then cut what doesn’t work.</p></div>
+<div><h3>Scale</h3><p>We raise budgets on proven campaigns and report results every month.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="head"><h2>Built for small and medium businesses that want to grow</h2><p>We work best with companies that already have a service or product that sells and want a steady, measurable stream of new customers.</p></div>
+<div class="who"><span>Home services</span><span>Healthcare and dental</span><span>Professional services</span><span>B2B and SaaS</span><span>E-commerce</span><span>Real estate</span><span>Local businesses</span></div>
+<div class="promise">
+<div><h3>Clear reporting</h3><p>You see leads, cost per lead, and revenue, not a pile of vanity metrics.</p></div>
+<div><h3>No long lock-in</h3><p>Month-to-month terms. You stay because the ads perform.</p></div>
+<div><h3>Your accounts, your data</h3><p>Ad accounts stay in your name. You own everything we build.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="head"><h2>Businesses we’ve run Meta Ads for</h2><p>Real campaigns for real businesses. Client results and quotes will appear here as they’re approved.</p></div><div class="svc"><div class="card"><h3>GreenFlow Ducts</h3><p>Meta Ads campaigns managed by LyftAds.</p></div><div class="card"><h3>TrueFlow Ducts</h3><p>Meta Ads campaigns managed by LyftAds.</p></div></div></div></section>
+
+<section id="faq" style="background:var(--white)"><div class="wrap">
+<div class="head"><h2>Common questions</h2><p></p></div>
+<div class="faq">
+<details><summary>How much should I spend on ads?</summary><p>It depends on your market and goals. Most businesses we speak with start with a test budget, and we’ll recommend a number after the audit based on your cost per lead and target volume.</p></details>
+<details><summary>How fast will I see results?</summary><p>Early data usually appears in the first few weeks. Stable, profitable performance typically takes a few months of testing and optimization.</p></details>
+<details><summary>Do you require a long contract?</summary><p>No. We work month to month, so you can see performance before committing further.</p></details>
+<details><summary>What size businesses do you work with?</summary><p>We focus on small and medium businesses that want to grow digitally. If you have an offer that sells, we can help you reach more of the right customers.</p></details>
+<details><summary>What does the free audit include?</summary><p>A review of your current ads, tracking, and landing page, plus a short list of the fixes we’d make first. If you have no ads running yet, we’ll outline a launch plan.</p></details>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap contact-grid">
+<div><h2>Get a free quote</h2><p style="margin-top:20px">Tell us about your business and we’ll reply within one business day with a custom quote and what we’d fix first.</p><div class="direct"><span>Prefer to email us directly?</span><a href="mailto:adslyft@gmail.com">adslyft@gmail.com</a></div></div>
+<form id="f">
+<div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Business<input name="biz" required autocomplete="organization"></label></div>
+<div class="two"><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Phone number<input type="tel" name="phone" required autocomplete="tel"></label></div>
+<label>Website (optional)<input name="site" placeholder="yourbusiness.com"></label>
+<label>Monthly ad budget<select name="budget"><option>Not advertising yet</option><option>Under $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $15,000</option><option>$15,000+</option></select></label>
+<label>What do you want to achieve?<textarea name="goal"></textarea></label>
+<button class="btn" type="submit" id="sb">Request my free quote</button><p id="st" role="status" aria-live="polite" style="font-size:15px;min-height:22px"></p>
+</form>
+</div></section>
+</main>
+
+<a class="btn float" href="#contact">Get a free quote</a>
+<footer><div class="wrap"><span>© <span id="y"></span> LyftAds. All rights reserved.</span><span>Digital growth for small and medium businesses</span></div></footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var ENDPOINT=''; // paste your Formspree URL here, e.g. https://formspree.io/f/xxxxxxx
+var fl=document.querySelector('.float'),ct=document.getElementById('contact');
+if(window.IntersectionObserver){new IntersectionObserver(function(e){fl.style.display=e[0].isIntersecting?'none':'inline-block';}).observe(ct);}
+function send(d){var st=document.getElementById('st'),sb=document.getElementById('sb'),f=document.getElementById('f');
+if(!ENDPOINT){var b=['Name: '+d.get('name'),'Business: '+d.get('biz'),'Email: '+d.get('email'),'Phone: '+d.get('phone'),'Website: '+d.get('site'),'Budget: '+d.get('budget'),'','Goal: '+d.get('goal')].join('\n');window.location.href='mailto:adslyft@gmail.com?subject='+encodeURIComponent('Quote request: '+d.get('biz'))+'&body='+encodeURIComponent(b);return;}
+sb.disabled=true;st.textContent='Sending...';
+fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){f.reset();st.textContent='Thanks! We’ll reply within one business day.';}else{st.textContent='Something went wrong. Please email adslyft@gmail.com.';}sb.disabled=false;}).catch(function(){st.textContent='Could not send. Please email adslyft@gmail.com.';sb.disabled=false;});}
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var d=new FormData(this);
+var body=['Name: '+d.get('name'),'Business: '+d.get('biz'),'Email: '+d.get('email'),'Website: '+d.get('site'),'Budget: '+d.get('budget'),'','Goal: '+d.get('goal')].join('\n');
+send(d);
+});
+</script>
+</body>
+</html>
