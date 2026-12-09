@@ -121,7 +121,9 @@ textarea{min-height:90px;resize:vertical}
 .direct a{color:var(--white)}
 footer{padding:36px 0;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.float{position:fixed;right:20px;bottom:20px;z-index:6;box-shadow:0 8px 24px rgba(13,27,62,.25)}
+.float{position:fixed;right:20px;bottom:20px;z-index:6;box-shadow:0 8px 24px rgba(13,27,62,.25);display:none}
+.price small{white-space:nowrap}
+.formnote{font-size:14px;color:var(--mute);margin:0}
 @media(max-width:900px){
 .hero-grid,.head,.contact-grid,.found-grid,.about{grid-template-columns:1fr}
 .svc,.promise,.plans{grid-template-columns:1fr}
@@ -130,7 +132,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .links a:not(.btn){display:none}
 section{padding:72px 0}
 }
-@media(max-width:520px){.flow,.two{grid-template-columns:1fr}}
+@media(max-width:520px){.flow,.two{grid-template-columns:1fr}.price{font-size:34px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -241,18 +243,19 @@ section{padding:72px 0}
 <label>Monthly ad budget<select name="budget"><option>Not advertising yet</option><option>Under $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $15,000</option><option>$15,000+</option><option>Pakistan: under Rs 1 lakh</option><option>Pakistan: Rs 1 to 3 lakh</option><option>Pakistan: Rs 3 lakh+</option></select></label>
 <label>What do you want to achieve?<textarea name="goal"></textarea></label>
 <label style="display:flex;gap:10px;align-items:center;font-weight:500"><input type="checkbox" name="founding" value="yes" style="width:auto"> I’d like to apply for a Founding Client spot</label>
-<button class="btn" type="submit" id="sb">Send my free audit request</button><p id="st" role="status" aria-live="polite" style="font-size:15px;min-height:22px"></p>
+<button class="btn wa" type="submit" id="sb">Send my request on WhatsApp</button><p class="formnote">Opens WhatsApp with your details filled in. Prefer email? <a href="mailto:workwithlyftads@gmail.com">workwithlyftads@gmail.com</a></p><p id="st" role="status" aria-live="polite" style="font-size:15px;min-height:22px"></p>
 </form>
 </div></section>
 </main>
 
-<a class="btn float" href="#contact">Free ad audit</a>
+<a class="btn float" href="#contact" style="display:none">Free ad audit</a>
 <footer><div class="wrap"><span>© <span id="y">2026</span> LyftAds. All rights reserved.</span><span>Meta Ads &amp; Google Ads for growing businesses · Pakistan &amp; worldwide</span></div></footer>
 
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 var ENDPOINT=''; // paste your Formspree URL here, e.g. https://formspree.io/f/xxxxxxx
 var EMAIL='workwithlyftads@gmail.com';
+var WHATSAPP='923428346738';
 // currency toggle
 function setCur(c){var u=c==='usd';
 document.getElementById('cur-usd').setAttribute('aria-pressed',u);document.getElementById('cur-pkr').setAttribute('aria-pressed',!u);
@@ -262,11 +265,13 @@ document.getElementById('cur-usd').addEventListener('click',function(){setCur('u
 document.getElementById('cur-pkr').addEventListener('click',function(){setCur('pkr')});
 try{if((Intl.DateTimeFormat().resolvedOptions().timeZone||'')==='Asia/Karachi')setCur('pkr');}catch(e){}
 // floating button
-var fl=document.querySelector('.float'),ct=document.getElementById('contact');
-if(window.IntersectionObserver){new IntersectionObserver(function(e){fl.style.display=e[0].isIntersecting?'none':'inline-block';}).observe(ct);}
+// shown only after the hero has scrolled away, hidden again at the contact form
+var fl=document.querySelector('.float'),ct=document.getElementById('contact'),hero=document.querySelector('.hero'),inHero=true,inContact=false;
+function upd(){fl.style.display=(inHero||inContact)?'none':'inline-block';}
+if(window.IntersectionObserver){new IntersectionObserver(function(e){inHero=e[e.length-1].isIntersecting;upd();}).observe(hero);new IntersectionObserver(function(e){inContact=e[e.length-1].isIntersecting;upd();}).observe(ct);}else{fl.style.display='inline-block';}
 // form
 function send(d){var st=document.getElementById('st'),sb=document.getElementById('sb'),f=document.getElementById('f');
-if(!ENDPOINT){var b=['Name: '+d.get('name'),'Business: '+d.get('biz'),'Email: '+d.get('email'),'Phone/WhatsApp: '+d.get('phone'),'Website/Instagram: '+d.get('site'),'Budget: '+d.get('budget'),'Founding Client: '+(d.get('founding')?'yes':'no'),'','Goal: '+d.get('goal')].join('\n');window.location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Free audit request: '+d.get('biz'))+'&body='+encodeURIComponent(b);return;}
+if(!ENDPOINT){var b=['Hi LyftAds, I would like a free ad audit.','','Name: '+d.get('name'),'Business: '+d.get('biz'),'Email: '+d.get('email'),'Phone/WhatsApp: '+d.get('phone'),'Website/Instagram: '+(d.get('site')||'-'),'Budget: '+d.get('budget'),'Founding Client: '+(d.get('founding')?'yes':'no'),'Goal: '+(d.get('goal')||'-')].join('\n');st.textContent='Opening WhatsApp… If nothing opens, message us at +92 342 8346738 or email '+EMAIL+'.';window.location.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(b);return;}
 sb.disabled=true;st.textContent='Sending...';
 fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){f.reset();st.textContent='Thanks! Your audit video will arrive within 48 hours.';}else{st.textContent='Something went wrong. Please email '+EMAIL+'.';}sb.disabled=false;}).catch(function(){st.textContent='Could not send. Please email '+EMAIL+'.';sb.disabled=false;});}
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();send(new FormData(this));});
