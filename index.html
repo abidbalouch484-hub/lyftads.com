@@ -125,7 +125,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .price small{white-space:nowrap}
 .formnote{font-size:14px;color:var(--mute);margin:0}
 @media(max-width:900px){
-.hero-grid,.head,.contact-grid,.found-grid,.about{grid-template-columns:1fr}
+.hero-grid,.head,.contact-grid,.found-grid,.about,#results .card.big{grid-template-columns:1fr!important}
 .svc,.promise,.plans{grid-template-columns:1fr}
 .flow{grid-template-columns:1fr 1fr;row-gap:36px}
 .steps{height:220px}
@@ -139,7 +139,7 @@ section{padding:72px 0}
 <body>
 <header><div class="wrap"><nav>
 <a class="logo" href="#top">Lyft<b>Ads</b></a>
-<div class="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="btn sm" href="#contact">Free ad audit</a></div>
+<div class="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#results">Results</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="btn sm" href="#contact">Free ad audit</a></div>
 </nav></div></header>
 
 <main id="top">
@@ -219,7 +219,17 @@ section{padding:72px 0}
 <div><p style="margin-top:0">LyftAds is based in Karachi, Pakistan. When you work with us, you talk to the person managing your ads, not an account manager reading from a script.</p><p>We work with businesses in Pakistan and abroad. Ad accounts stay in your name, and every report explains results in plain language.</p></div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap"><div class="head"><h2>Businesses we’ve run Meta Ads for</h2><p>Real campaigns for real businesses. Client results and quotes will appear here as they’re approved.</p></div><div class="svc"><div class="card"><h3>GreenFlow Ducts</h3><p>Meta Ads campaigns managed by LyftAds.</p></div><div class="card"><h3>TrueFlow Ducts</h3><p>Meta Ads campaigns managed by LyftAds.</p></div></div></div></section>
+<section id="results" style="padding-top:0"><div class="wrap"><div class="head"><h2>Real results from a real ad account</h2><p>Numbers straight from Meta Ads Manager. No mock-ups, no rounding up.</p></div>
+<div class="card big" style="display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center">
+<div><p style="color:#8FA8FF;font-weight:600">Case study · GreenFlow Ducts Canada · Duct cleaning</p><h3 style="font-size:clamp(30px,4vw,44px);margin:10px 0 14px">33% lower cost per WhatsApp lead. 47% lower in Calgary.</h3><p>Started in July 2026 with one test campaign. We split the budget by region, switched to price-led flyers, and turned off the region that didn't work.</p></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div style="background:#18264F;border-radius:16px;padding:18px"><div style="font:800 32px var(--display);color:var(--sun)">Rs 936</div><div style="font-size:14px;color:#C7D0EE">per WhatsApp chat, down from Rs 1,404</div></div>
+<div style="background:#18264F;border-radius:16px;padding:18px"><div style="font:800 32px var(--display);color:var(--sun)">Rs 749</div><div style="font-size:14px;color:#C7D0EE">per chat in Calgary, the best region</div></div>
+<div style="background:#18264F;border-radius:16px;padding:18px"><div style="font:800 32px var(--display);color:var(--sun)">3.19%</div><div style="font-size:14px;color:#C7D0EE">click-through rate, up from 1.88%</div></div>
+<div style="background:#18264F;border-radius:16px;padding:18px"><div style="font:800 32px var(--display);color:var(--sun)">67</div><div style="font-size:14px;color:#C7D0EE">WhatsApp conversations in total</div></div>
+</div></div>
+<p class="fine">Meta Ads, July–December 2026. Ad account billed in PKR. Results vary by business, market and budget.</p>
+</div></section>
 
 <section id="faq" style="background:var(--white)"><div class="wrap">
 <div class="head"><h2>Common questions</h2><p></p></div>
